@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jack 'n' Jill School</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/css/lightbox.min.css" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background: #f9f9f9;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #003366, #006699);
+      padding: 30px 20px;
+      text-align: center;
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header h1 {
+      font-size: 2.5rem;
+    }
+    nav {
+      background: rgba(0, 0, 0, 0.05);
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 90px;
+      z-index: 999;
+    }
+    nav a {
+      margin: 0 15px;
+      color: #006699;
+      text-decoration: none;
+      font-weight: 500;
+    }
+    section.hero {
+      background: url('https://images.unsplash.com/photo-1600566753082-6a64f5d9822e') no-repeat center/cover;
+      height: 90vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 6px #000;
+    }
+    .hero h2 {
+      font-size: 3rem;
+      max-width: 800px;
+      text-align: center;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    section h3 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #003366;
+    }
+    footer {
+      background: #003366;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    #scrollTopBtn {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: #006699;
+      color: white;
+      border: none;
+      padding: 12px 15px;
+      border-radius: 50%;
+      font-size: 18px;
+      cursor: pointer;
+      display: none;
+    }
+    
+/* Contact Section */
+.contact {
+  background-color: #0d0d0d;
+  color: #f1f1f1;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.contact h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.contact p {
+  font-size: 1.1rem;
+  margin-bottom: 40px;
+  color: #ccc;
+}
+
+.contact-form {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.contact-form label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 500;
+  color: #ddd;
+}
+
+
+  </style>
+</head>
+<body>
+  <header data-aos="fade-down">
+    <h1>Jack 'n' Jill School</h1>
+    <p>Inspiring Minds, Creating Futures</p>
+  </header>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#academics">Academics</a>
+    <a href="#facilities">Facilities</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#admission">Admission</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <section class="hero">
+    <h2 data-aos="zoom-in">Welcome to Jack 'n' Jill – A Home of Learning, Growth, and Excellence</h2>
+  </section>
+  <section id="about" data-aos="fade-up">
+    <h3>About Us</h3>
+    <p>Jack 'n' Jill is a premier educational institution nurturing students with values, wisdom, and a future-ready mindset. We combine academic excellence with moral education in a nurturing environment.</p>
+  </section>
+  <section id="academics" data-aos="fade-up">
+    <h3>Academics</h3>
+    <div class="grid">
+      <div class="card">
+        <h4>Pre-Primary</h4>
+        <p>Play-based curriculum to build foundational skills with fun.</p>
+      </div>
+      <div class="card">
+        <h4>Primary</h4>
+        <p>Focus on reading, writing, numeracy and curiosity-led learning.</p>
+      </div>
+      <div class="card">
+        <h4>Middle School</h4>
+        <p>Exploration of Science, Maths, Language and Arts in depth.</p>
+      </div>
+    </div>
+  </section>
+  <section id="facilities" data-aos="fade-up">
+    <h3>Our Facilities</h3>
+    <ul>
+      <li>Smart Classrooms</li>
+      <li>Science & Computer Labs</li>
+      <li>Library & Reading Zone</li>
+      <li>Playground & Sports</li>
+      <li>Transport & GPS Tracking</li>
+    </ul>
+  </section>
+  <section id="gallery" data-aos="fade-up">
+    <h3>Gallery</h3>
+    <div class="grid gallery">
+      <a href="https://placekitten.com/600/400" data-lightbox="gallery"><img src="https://placekitten.com/600/400" alt="Gallery Image 1"></a>
+      <a href="https://placekitten.com/601/400" data-lightbox="gallery"><img src="https://placekitten.com/601/400" alt="Gallery Image 2"></a>
+      <a href="https://placekitten.com/602/400" data-lightbox="gallery"><img src="https://placekitten.com/602/400" alt="Gallery Image 3"></a>
+    </div>
+  </section>
+  <section id="admission" data-aos="fade-up">
+    <h3>Admissions Open</h3>
+    <p>Enroll now for the academic year 2025-26. Contact our office or apply online. We welcome young minds with dreams and determination.</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section  data-aos="fade-up" class="contact">
+    <h3>Contact Us</h3>
+    <div class="contactop2">
+    <form action="#" method="POST">
+      <input type="text" placeholder="Your Name" required><br><br>
+      <input type="email" placeholder="Your Email" required><br><br>
+      <textarea placeholder="Your Message" rows="5" required></textarea><br><br>
+      <button type="submit">Send Message</button>
+    </form>
+    </div>
+    <p>Email: info@jacknjillschool.in</p>
+    <p>Phone: +91-097705 34429</p>
+    <p>Address: V8RR+65V, Teacher Colony Rd, Shree Ram Colony, Subhash Ganj, Dabra, Madhya Pradesh 475110 India</p>
+    <iframe src="https://maps.google.com/maps?q=india&t=&z=13&ie=UTF8&iwloc=&output=embed" width="100%" height="300" style="margin-top:20px;border:0;"></iframe>
+  </section>
+  <footer>
+    <p>&copy; 2025 Jack 'n' Jill School. All rights reserved.</p>
+    <br>
+    <p>Powerd By ZenxZzo.Ai</p>
+  </footer>
+
+  <button id="scrollTopBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lightbox2@2.11.4/dist/js/lightbox.min.js"></script>
+  <script>
+    AOS.init();
+    window.onscroll = function() {
+      const btn = document.getElementById("scrollTopBtn");
+      if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+        btn.style.display = "block";
+      } else {
+        btn.style.display = "none";
+      }
+    };
+  </script>
+</body>
+</html>

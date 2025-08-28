@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Café Bliss</title>
+  <link rel="stylesheet" href="cafe.css">
+</head>
+<body>
+  <!-- Hero Section -->
+  <header class="hero">
+    <h1>Welcome to Café Bliss</h1>
+    <p>Brewed Fresh. Served with Love.</p>
+    <button class="order-btn" onclick="openWhatsApp()">Order on WhatsApp</button>
+  </header>
+
+  <!-- Menu Section -->
+  <section class="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-grid" id="menuGrid">
+      <!-- Menu items will be injected here -->
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section class="reviews">
+    <h2>Customer Reviews</h2>
+    <div class="review">
+      <p>"Best coffee in town! ☕"</p>
+      <div class="stars">⭐⭐⭐⭐⭐</div>
+    </div>
+    <div class="review">
+      <p>"Lovely ambiance and great snacks."</p>
+      <div class="stars">⭐⭐⭐⭐</div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact">
+    <h2>Visit Us</h2>
+    <p>123 Brew Street, Coffee City</p>
+    <p>Open: 8 AM - 10 PM</p>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!..." 
+            width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </section>
+
+  <!-- Floating WhatsApp -->
+  <a href="#" class="whatsapp-float" onclick="openWhatsApp()">💬</a>
+
+  <script src="cafe.js"></script>
+</body>
+</html>

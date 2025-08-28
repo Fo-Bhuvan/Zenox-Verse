@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bhuvan | Premium Portfolio</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Link to external CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-black text-white font-sans">
+
+  <!-- Navbar -->
+  <header class="fixed w-full z-50 bg-black bg-opacity-60 backdrop-blur border-b border-gray-800">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-purple-500">Bhuvan</h1>
+      <nav class="space-x-6 text-gray-300">
+        <a href="#home" class="hover:text-white">Home</a>
+        <a href="#about" class="hover:text-white">About</a>
+        <a href="#projects" class="hover:text-white">Projects</a>
+        <a href="#contact" class="hover:text-white">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="h-screen flex items-center justify-center text-center px-4">
+    <div>
+      <h2 class="text-4xl md:text-6xl font-extrabold mb-4 glow-text">Hi, I’m Bhuvan</h2>
+      <p class="text-lg md:text-2xl text-gray-300 max-w-xl mx-auto">I design premium websites, craft digital experiences, and build brand identities that stand out.</p>
+      <a href="#contact" class="mt-8 inline-block px-6 py-3 bg-purple-600 hover:bg-purple-700 text-white rounded-xl shadow-lg transition">Let’s Work Together</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-20 px-6 max-w-5xl mx-auto">
+    <h3 class="text-3xl font-bold mb-6 text-purple-400">About Me</h3>
+    <div class="glass p-6 rounded-xl text-gray-300">
+      <p class="text-lg">I'm a passionate web developer, UI/UX designer, and digital creator. With years of experience and an eye for modern, minimal yet premium design, I help businesses turn their vision into stunning digital products.</p>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-20 px-6 max-w-6xl mx-auto">
+    <h3 class="text-3xl font-bold mb-10 text-purple-400">What I Offer</h3>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="glass p-6 rounded-xl">
+        <h4 class="text-xl font-semibold mb-2">Web Development</h4>
+        <p class="text-gray-300">Clean, fast, and responsive websites tailored to your business goals.</p>
+      </div>
+      <div class="glass p-6 rounded-xl">
+        <h4 class="text-xl font-semibold mb-2">UI/UX Design</h4>
+        <p class="text-gray-300">Intuitive and beautiful interfaces to elevate user experience.</p>
+      </div>
+      <div class="glass p-6 rounded-xl">
+        <h4 class="text-xl font-semibold mb-2">Meta/Google Ads</h4>
+        <p class="text-gray-300">Ads that convert — backed by data and creative strategy.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-20 px-6 max-w-6xl mx-auto">
+    <h3 class="text-3xl font-bold mb-10 text-purple-400">Featured Projects</h3>
+    <div class="grid md:grid-cols-2 gap-10">
+      <div class="glass rounded-xl overflow-hidden">
+        <img src="https://via.placeholder.com/600x300" alt="Project 1" class="w-full h-48 object-cover">
+        <div class="p-4">
+          <h4 class="text-xl font-semibold">Luxury Brand Website</h4>
+          <p class="text-gray-400">Modern website built for a premium fashion brand using Tailwind and animations.</p>
+        </div>
+      </div>
+      <div class="glass rounded-xl overflow-hidden">
+        <img src="https://via.placeholder.com/600x300" alt="Project 2" class="w-full h-48 object-cover">
+        <div class="p-4">
+          <h4 class="text-xl font-semibold">AI Landing Page</h4>
+          <p class="text-gray-400">Sleek dark-themed landing page for an AI product launch.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 px-6 max-w-4xl mx-auto">
+    <h3 class="text-3xl font-bold mb-6 text-purple-400">Contact Me</h3>
+    <form class="space-y-6 glass p-6 rounded-xl">
+      <input type="text" placeholder="Your Name" class="w-full p-3 bg-black border border-gray-700 rounded-xl text-white placeholder-gray-500" />
+      <input type="email" placeholder="Your Email" class="w-full p-3 bg-black border border-gray-700 rounded-xl text-white placeholder-gray-500" />
+      <textarea rows="4" placeholder="Your Message" class="w-full p-3 bg-black border border-gray-700 rounded-xl text-white placeholder-gray-500"></textarea>
+      <button type="submit" class="bg-purple-600 hover:bg-purple-700 text-white px-6 py-3 rounded-xl transition">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center text-gray-500 py-6 border-t border-gray-800">
+    <p>© 2025 Bhuvan | Crafted with 💜</p>
+  </footer>
+
+</body>
+</html>
