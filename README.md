@@ -4,4 +4,4 @@ Digital studio founded by [Bhuvan Jha](https://github.com/Fo-Bhuvan). The site i
 
 Open index.html in a modern browser. The project brief is prepared locally for manual sharing. No enquiries or orders are transmitted automatically.
 
-The repository retains its original name to preserve existing links.
+[Founder portfolio](https://github.com/Fo-Bhuvan/Bhuvan.in) · [GitHub profile](https://github.com/Fo-Bhuvan)
