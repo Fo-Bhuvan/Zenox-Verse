@@ -1,103 +1,33 @@
-<!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bhuvan | Premium Portfolio</title>
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Zenox Verse — Digital agency</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#101010;color:#faf8f4;font:16px Arial,sans-serif;max-width:1700px}header,section,footer{margin:0 6%;border-bottom:1px solid #343434;padding:64px 0}header,nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:24px}header{padding:22px 0}a,button{color:inherit;text-decoration:none;cursor:pointer;font:inherit}button,.pill{display:inline-block;background:#ff612a;color:#111;border:none;border-radius:32px;padding:15px 23px;font-weight:600}a:hover,button:hover,summary:hover{opacity:.78}nav{gap:36px;font-size:15px}strong{font-size:25px;letter-spacing:-1px}i{display:inline-block;transform:skew(-16deg);color:coral;font:bold 34px Arial;margin-right:8px}small{font:12px monospace;letter-spacing:1.7px;text-transform:uppercase;color:#ff784a}#home{position:relative;padding:clamp(65px,8vw,145px) 0;isolation:isolate}canvas{position:absolute;width:56%;right:-4%;top:0;height:100%;z-index:-1}h1,h2{font-size:clamp(58px,7.4vw,128px);letter-spacing:-.075em;line-height:.96;margin:28px 0;font-weight:550}em{color:#ff632d;font-style:normal}p{color:#bbb;line-height:1.6;max-width:620px;font-size:18px}#home p{width:44%;max-width:490px;margin-bottom:32px}.outline{background:transparent;color:white;border:1px solid #555;margin-left:10px}h2{font-size:clamp(38px,4vw,72px)}details,.row{border-top:1px solid #363636;padding:21px 0}summary{cursor:pointer;font-size:23px;list-style:none}summary:after{content:'+';float:right;color:coral}details[open] summary:after{content:'−'}dialog{background:#202020;color:white;border:1px solid #555;border-radius:20px;padding:26px;width:min(92%,470px)}dialog::backdrop{background:#000b}input,textarea{width:100%;padding:14px;margin:8px 0 18px;font:inherit}dialog form[method]{float:right}footer{font-size:14px}#work{background:#20201e;padding:42px;border-radius:22px;margin-top:45px}
+@media(max-width:760px){header{flex-wrap:wrap;gap:15px}nav{order:3;width:100%;gap:8px}button,.pill{padding:13px 16px;font-size:14px}#home{padding:48px 0 0;display:flex;flex-direction:column}#home p{width:100%;margin-top:0}canvas{position:relative;width:100%;right:auto;height:85vw}#work{padding:25px}strong{font-size:21px}h1{font-size:13vw}}
 
-  <!-- Tailwind CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
-
-  <!-- Link to external CSS -->
-  <link rel="stylesheet" href="style.css" />
-</head>
-<body class="bg-black text-white font-sans">
-
-  <!-- Navbar -->
-  <header class="fixed w-full z-50 bg-black bg-opacity-60 backdrop-blur border-b border-gray-800">
-    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
-      <h1 class="text-2xl font-bold text-purple-500">Bhuvan</h1>
-      <nav class="space-x-6 text-gray-300">
-        <a href="#home" class="hover:text-white">Home</a>
-        <a href="#about" class="hover:text-white">About</a>
-        <a href="#projects" class="hover:text-white">Projects</a>
-        <a href="#contact" class="hover:text-white">Contact</a>
-      </nav>
-    </div>
-  </header>
-
-  <!-- Hero -->
-  <section id="home" class="h-screen flex items-center justify-center text-center px-4">
-    <div>
-      <h2 class="text-4xl md:text-6xl font-extrabold mb-4 glow-text">Hi, I’m Bhuvan</h2>
-      <p class="text-lg md:text-2xl text-gray-300 max-w-xl mx-auto">I design premium websites, craft digital experiences, and build brand identities that stand out.</p>
-      <a href="#contact" class="mt-8 inline-block px-6 py-3 bg-purple-600 hover:bg-purple-700 text-white rounded-xl shadow-lg transition">Let’s Work Together</a>
-    </div>
-  </section>
-
-  <!-- About -->
-  <section id="about" class="py-20 px-6 max-w-5xl mx-auto">
-    <h3 class="text-3xl font-bold mb-6 text-purple-400">About Me</h3>
-    <div class="glass p-6 rounded-xl text-gray-300">
-      <p class="text-lg">I'm a passionate web developer, UI/UX designer, and digital creator. With years of experience and an eye for modern, minimal yet premium design, I help businesses turn their vision into stunning digital products.</p>
-    </div>
-  </section>
-
-  <!-- Services -->
-  <section id="services" class="py-20 px-6 max-w-6xl mx-auto">
-    <h3 class="text-3xl font-bold mb-10 text-purple-400">What I Offer</h3>
-    <div class="grid md:grid-cols-3 gap-8">
-      <div class="glass p-6 rounded-xl">
-        <h4 class="text-xl font-semibold mb-2">Web Development</h4>
-        <p class="text-gray-300">Clean, fast, and responsive websites tailored to your business goals.</p>
-      </div>
-      <div class="glass p-6 rounded-xl">
-        <h4 class="text-xl font-semibold mb-2">UI/UX Design</h4>
-        <p class="text-gray-300">Intuitive and beautiful interfaces to elevate user experience.</p>
-      </div>
-      <div class="glass p-6 rounded-xl">
-        <h4 class="text-xl font-semibold mb-2">Meta/Google Ads</h4>
-        <p class="text-gray-300">Ads that convert — backed by data and creative strategy.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Projects -->
-  <section id="projects" class="py-20 px-6 max-w-6xl mx-auto">
-    <h3 class="text-3xl font-bold mb-10 text-purple-400">Featured Projects</h3>
-    <div class="grid md:grid-cols-2 gap-10">
-      <div class="glass rounded-xl overflow-hidden">
-        <img src="https://via.placeholder.com/600x300" alt="Project 1" class="w-full h-48 object-cover">
-        <div class="p-4">
-          <h4 class="text-xl font-semibold">Luxury Brand Website</h4>
-          <p class="text-gray-400">Modern website built for a premium fashion brand using Tailwind and animations.</p>
-        </div>
-      </div>
-      <div class="glass rounded-xl overflow-hidden">
-        <img src="https://via.placeholder.com/600x300" alt="Project 2" class="w-full h-48 object-cover">
-        <div class="p-4">
-          <h4 class="text-xl font-semibold">AI Landing Page</h4>
-          <p class="text-gray-400">Sleek dark-themed landing page for an AI product launch.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <section id="contact" class="py-20 px-6 max-w-4xl mx-auto">
-    <h3 class="text-3xl font-bold mb-6 text-purple-400">Contact Me</h3>
-    <form class="space-y-6 glass p-6 rounded-xl">
-      <input type="text" placeholder="Your Name" class="w-full p-3 bg-black border border-gray-700 rounded-xl text-white placeholder-gray-500" />
-      <input type="email" placeholder="Your Email" class="w-full p-3 bg-black border border-gray-700 rounded-xl text-white placeholder-gray-500" />
-      <textarea rows="4" placeholder="Your Message" class="w-full p-3 bg-black border border-gray-700 rounded-xl text-white placeholder-gray-500"></textarea>
-      <button type="submit" class="bg-purple-600 hover:bg-purple-700 text-white px-6 py-3 rounded-xl transition">Send Message</button>
-    </form>
-  </section>
-
-  <!-- Footer -->
-  <footer class="text-center text-gray-500 py-6 border-t border-gray-800">
-    <p>© 2025 Bhuvan | Crafted with 💜</p>
-  </footer>
-
-</body>
-</html>
+html{scroll-behavior:smooth;background:#070810}body{background:radial-gradient(ellipse at 78% 14%,#35256380,transparent 32%),radial-gradient(ellipse at 10% 54%,#13294488,transparent 36%),#080911;color:#f8f8ff}
+header,article,details,dialog{background:linear-gradient(125deg,#ffffff11,#ffffff05);border:1px solid #ffffff24;box-shadow:inset 0 1px #ffffff0d,0 14px 42px #0002;backdrop-filter:blur(23px);border-radius:22px}
+header{margin-top:20px;padding:14px 22px}i,small,details[open] summary:after,summary:after,article a{color:#b5a6ff}i{font-style:italic}em{background:linear-gradient(100deg,#b29aff,#7be7ff);background-clip:text;color:transparent}
+button,.pill{background:#c3b6ff;color:#101021}.outline{background:#ffffff09;color:white}canvas{filter:drop-shadow(0 0 25px #836cff44)}
+details{margin:12px 0;padding:22px}#work{background:none;padding:60px 0;margin-top:0;border-radius:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}article{padding:24px;display:flex;flex-direction:column}article a,article button{margin-top:auto;align-self:flex-start}h3{font-size:25px;margin:14px 0 0}p{color:#c4c4d1}.cover{height:180px;display:grid;place-items:center;border-radius:13px;margin-bottom:24px;font:italic 36px Georgia}.cafe{background:radial-gradient(circle at 80% 0%,#dfbb85,#562e43)}.tdr{background:repeating-radial-gradient(ellipse at 50% 160%,#163e38 0 12px,#3a6251 13px 14px);color:#ffedc0}.code{background:linear-gradient(140deg,#34226c,#105c77);font:32px monospace}.review{padding:clamp(24px,5vw,65px)}.review p{font-size:clamp(23px,3vw,40px);line-height:1.35;max-width:880px;color:white}.review span{color:#bdb9d2;font-size:14px}.links{display:flex;align-items:center;flex-wrap:wrap;gap:24px;margin-top:30px}dialog{background:#131322f5}input,textarea{background:#090a14;border:1px solid #525067;border-radius:10px;color:white}
+@media(max-width:940px){.grid{grid-template-columns:1fr}header{flex-wrap:wrap}nav{gap:15px}}@media(max-width:760px){header{padding:14px;margin:12px 3% 0}nav{font-size:14px;gap:5px}header button{padding:10px;font-size:12px}strong{font-size:18px}summary{font-size:18px}.row{flex-wrap:wrap}#home{padding-top:48px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<header><strong><i>Z</i>Zenox Verse</strong><nav><a href="#services">Services</a><a href="#work">Projects</a><a href="#feedback">Feedback</a><a href="#about">About</a></nav><button onclick="brief.showModal()">Start a project ↗</button></header>
+<section id=home><small>● &nbsp; Independent digital agency</small><h1>We design.<br>We build.<br><em>We automate.</em></h1><p>Zenox Verse builds websites, brand identities and AI tools that help businesses reach and serve more customers.</p><div><a class=pill href="#work">View projects ↘</a><a class="pill outline" href="#services">Our services ↓</a></div><canvas width=1400 height=1400 style="object-fit:contain"></canvas></section>
+<section id=services><small>01 / Expertise</small><h2>Our services</h2><div id=list></div></section>
+<section id=work><small>02 / Selected work</small><h2>Projects</h2><div class=grid>
+<article><div class="cover cafe">Table & Toast</div><small>Interactive prototype</small><h3>Digital café menu</h3><p>Choose dishes and watch the total change in a sample mobile ordering flow.</p><button onclick="document.getElementById('menu').showModal()">Try the menu ↗</button></article>
+<article><div class="cover tdr">TDR Café</div><small>Web development</small><h3>The TDR Café</h3><p>A café website that introduces the restaurant and its food to online visitors.</p><a href="https://github.com/Fo-Bhuvan/The-TDR-Cafe">Explore source ↗</a></article>
+<article><div class="cover code">{ Flask }</div><small>Python development</small><h3>Enquiry backend</h3><p>A Flask project for handling messages from a website contact form.</p><a href="https://github.com/Fo-Bhuvan/flask-contact-backend">Explore source ↗</a></article></div></section>
+<section id=feedback><small>03 / Client feedback</small><h2>After the edit</h2><article class=review><small>Video editing · August 2026</small><p>Our client was delighted with the finished video and described the editing as amazing and impressive.</p><span>Feedback summarized by the studio</span></article></section>
+<section id=about><small>04 / Behind Zenox Verse</small><h2>Meet Bhuvan Jha</h2><p>I founded Zenox Verse in India to help businesses bring their ideas online. My work spans websites, digital menus, creative campaigns and automation.</p><div class=links><a class=pill href="https://bhuvan-in.netlify.app/">Founder portfolio ↗</a><a href="https://bhuvan-dark-knight.welcomingebony32.chatgpt.site/">Batman portfolio · Private ↗</a><a href="https://www.linkedin.com/in/bhuvan-jha-63a163357/">LinkedIn ↗</a><a href="https://www.instagram.com/_bhuvan.in_/">Instagram ↗</a><a href="https://github.com/Fo-Bhuvan">GitHub ↗</a></div></section><footer>© Zenox Verse <a href="#">Back to top ↑</a></footer>
+<dialog id=brief><form method=dialog><button aria-label=Close>×</button></form><h2>Project brief</h2><p>Prepare a brief to share with the studio through your preferred channel. Nothing is sent automatically.</p><form id=f><label>Your name<input required name=person></label><label>What would you like to build?<textarea required name=idea rows=4></textarea></label><button>Prepare brief</button></form><div hidden id=result><textarea readonly id=out></textarea><button onclick="navigator.clipboard.writeText(out.value).then(()=>this.textContent='Copied').catch(()=>out.select())">Copy brief</button><p><a href="https://www.linkedin.com/in/bhuvan-jha-63a163357/">Open Bhuvan’s LinkedIn to share ↗</a></p></div></dialog>
+<dialog id=menu><form method=dialog><button aria-label=Close>×</button></form><h2>Table & Toast</h2><p>Sample menu · No orders are sent</p><div id=items></div><p id=total></p><button onclick="q.fill(0);draw()">Reset order</button></dialog>
+<script>
+for(let [a,b] of Object.entries({'Web development & UI/UX':'Responsive websites, landing pages and online stores designed around the actions your customers need to take.','AI chatbots & automation':'Answer common questions, collect enquiries and route requests to your team.','Brand design & video':'Logos, social graphics and edited short videos with a consistent visual identity.','Advertising & social media':'Campaign planning, creative production and performance tracking for Meta and Google Ads.','Digital QR menus':'Mobile menus with editable prices, categories and WhatsApp ordering options.'}))list.innerHTML+='<details><summary>'+a+'</summary><p>'+b+'</p></details>'
+f.onsubmit=e=>{e.preventDefault();out.value='Hi Zenox Verse, I’m '+f.person.value+'. '+f.idea.value;result.hidden=false;result.querySelector('button').textContent='Copy brief'}
+let q=[0,0,0],prices=[160,240,190];function draw(){items.innerHTML=['Iced latte','Avocado toast','Berry waffles'].map((v,j)=>'<div class=row>'+v+' ₹'+prices[j]+'<span><button aria-label="Remove '+v+'" onclick="q['+j+']=Math.max(0,q['+j+']-1);draw()">−</button> '+q[j]+' <button aria-label="Add '+v+'" onclick="q['+j+']++;draw()">+</button></span></div>').join('');total.textContent='Total ₹'+q.reduce((s,n,j)=>s+n*prices[j],0)}draw()
+let c=document.querySelector('canvas').getContext('2d'),{sin:S,cos:C,PI}=Math;
+function point(t){let r=318+119*C(3*t),x=r*C(2*t),y=r*S(2*t),z=223*S(3*t);return [x*.88-y*.475,x*.475+y*.88,z]}
+let rings=[];for(let j=0;j<460;j++){let t=j*2*PI/460,[x,y,z]=point(t),[a,b,d]=point(t+.001);a-=x;b-=y;d-=z;let l=Math.hypot(a,b),m=Math.hypot(l,d),p=new Path2D;for(let k=0;k<=110;k++){let u=k*PI/55,r=164+22*S(5*t+2*u),v=r*C(u),w=r*S(u);p.lineTo(700+1.04*(x-b/l*v-a*d/l/m*w),745+1.04*(y+a/l*v-b*d/l/m*w))}rings.push({p,z,t})}
+for(let {p,z,t} of rings.sort((a,b)=>a.z-b.z)){let g=c.createLinearGradient(200,1200,1100,160);g.addColorStop(0,'#4536cb');g.addColorStop(.48,'#8971ff');g.addColorStop(.75,'#82eaff');g.addColorStop(1,'#faedff');c.fillStyle='rgba(8,6,23,.105)';c.fill(p);c.strokeStyle=g;c.globalAlpha=.63+.32*S(t*7);c.lineWidth=2.7;c.stroke(p);c.globalAlpha=1}
+</script></html>
